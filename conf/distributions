@@ -1,0 +1,8 @@
+Origin: Atoll
+Label: Atoll
+Suite: atoll
+Codename: atoll
+Architectures: arm64 amd64
+Components: main
+Description: Atoll's own packages
+SignWith: C4AB74CB3D5F2A7DBA7D114070F77380A110F811
