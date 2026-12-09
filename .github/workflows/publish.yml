@@ -1,0 +1,73 @@
+name: Publish
+
+# The whole site is rebuilt from debs.list on every run and deployed to GitHub Pages: /deb is the apt archive,
+# /atoll-archive-keyring.{gpg,asc} its public key. A pull request builds and checks with a throwaway key and does
+# not deploy; main signs with ATOLL_ARCHIVE_KEY and deploys.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    container: debian:sid
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends reprepro gpg gpg-agent curl ca-certificates apt
+      - name: Build the archive
+        env:
+          ATOLL_ARCHIVE_KEY: ${{ github.event_name != 'pull_request' && secrets.ATOLL_ARCHIVE_KEY || '' }}
+        run: sh build-deb.sh site
+      - name: apt reads it
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != pull_request ]; then export ATOLL_FPR=C4AB74CB3D5F2A7DBA7D114070F77380A110F811; fi
+          sh tests/check-deb.sh site
+      - name: Index page
+        run: cp index.html site/ && touch site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  online:
+    if: github.event_name != 'pull_request'
+    needs: deploy
+    runs-on: ubuntu-24.04
+    container: debian:sid
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends gpg curl ca-certificates apt
+      - name: apt reads the published archive
+        run: |
+          mkdir pub
+          curl -fsSL --retry 5 --retry-delay 10 -o pub/atoll-archive-keyring.gpg https://jumplink.github.io/atoll-archive/atoll-archive-keyring.gpg
+          ATOLL_FPR=C4AB74CB3D5F2A7DBA7D114070F77380A110F811 sh tests/check-deb.sh pub https://jumplink.github.io/atoll-archive/deb

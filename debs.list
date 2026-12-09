@@ -1,0 +1,5 @@
+# The packages in Atoll's apt archive: one line per .deb, its SHA-256 and the release asset it comes from.
+# Only tagged releases of the source repos; a new version is a new line here (and the old one removed), in a PR.
+# build-deb.sh refuses a file whose hash differs.
+cf2e4c75624e821f1535b64dd07105b98f80755e1d0f24178ce465b12206d0fa https://github.com/JumpLink/lotsman/releases/download/v0.6.0/lotsman-app_0.6.0-1_all.deb
+c8fc076316823267326625f1d827881405ed86e0afccc6e706fb8a4861a03fb1 https://github.com/JumpLink/curlew/releases/download/v0.2.2/curlew_0.2.2-1_amd64.deb
