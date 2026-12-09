@@ -1,12 +1,12 @@
 # The packages in Atoll's apt archive: one line per .deb, its SHA-256 and the release asset it comes from.
 # Only tagged releases of the source repos; a new version is a new line here (and the old one removed), in a PR.
 # build-deb.sh refuses a file whose hash differs.
+df39f17d5bb3eaf72c74597f4acb4013398c2ce3ff2a9e523227c63eefa14afb https://github.com/JumpLink/atoll/releases/download/atoll/0.1.3/atoll-archive-keyring_0.1.3_all.deb
+c016449ef523c6d2aacc11719a50458768790f103bceb2c955c9b36ce7ee41e2 https://github.com/JumpLink/atoll/releases/download/atoll/0.1.3/atoll-flatpak-defaults_0.1.3_all.deb
+64f139aa791003ddd5c7e771b57ca3d8966b0401da0ec0c66f88df22ded4a699 https://github.com/JumpLink/atoll/releases/download/atoll/0.1.3/atoll-session_0.1.3_all.deb
+a86c1b6736584cf7010c343c50f49889f6bfe2999ed00d96d74cf746d75a5802 https://github.com/JumpLink/atoll/releases/download/atoll/0.1.3/gnome-shell-extension-atoll_0.1.3_all.deb
 cf2e4c75624e821f1535b64dd07105b98f80755e1d0f24178ce465b12206d0fa https://github.com/JumpLink/lotsman/releases/download/v0.6.0/lotsman-app_0.6.0-1_all.deb
 c8fc076316823267326625f1d827881405ed86e0afccc6e706fb8a4861a03fb1 https://github.com/JumpLink/curlew/releases/download/v0.2.2/curlew_0.2.2-1_amd64.deb
-0f0573c05aa37f8a09e3cd32bd9a48171d7a0437205d8423d14eb18e1b8f92dd https://github.com/JumpLink/atoll/releases/download/atoll%2F0.1.2/atoll-archive-keyring_0.1.2_all.deb
-746926111f71ca2d18fdf7f6c79e4e18fd227c0d83aef4588d9e53c77281d5dc https://github.com/JumpLink/atoll/releases/download/atoll%2F0.1.2/atoll-flatpak-defaults_0.1.2_all.deb
-61a372f0df7254fd66fb7eb9b54439c9b46d0f25f8628fd0453d9966075c7398 https://github.com/JumpLink/atoll/releases/download/atoll%2F0.1.2/atoll-session_0.1.2_all.deb
-72e76c89987a1cb283dd879f9dc9ac80cde7bceeb5fc41e8404491ece86bef39 https://github.com/JumpLink/atoll/releases/download/atoll%2F0.1.2/gnome-shell-extension-atoll_0.1.2_all.deb
 4b55524644131b0a828a446eb29222be8a589f48b085775758e9f549c6c88bce https://github.com/JumpLink/atoll/releases/download/pkg/libcamera/0.7.2-1%2Bsurya21%2Bfajita14/gstreamer1.0-libcamera_0.7.2-1%2Bsurya21%2Bfajita14_arm64.deb
 38ce52016511bcd61e96075bc3ac99b759279800cc69378b2f8a8cf1ef79f2e2 https://github.com/JumpLink/atoll/releases/download/pkg/libcamera/0.7.2-1%2Bsurya21%2Bfajita14/libcamera0.7_0.7.2-1%2Bsurya21%2Bfajita14_arm64.deb
 74aa143c4c3af4b2c99458ae28a4da98e0510952c743fd982a84600c7c24d14c https://github.com/JumpLink/atoll/releases/download/pkg/libcamera/0.7.2-1%2Bsurya21%2Bfajita14/libcamera-dev_0.7.2-1%2Bsurya21%2Bfajita14_arm64.deb
