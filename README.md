@@ -1,19 +1,19 @@
 # atoll-archive
 
 Atoll's apt archive (and later its Flatpak remote), published on GitHub Pages at
-<https://jumplink.github.io/atoll-archive/>.
+<https://atoll-os.github.io/atoll-archive/>.
 
 | Path | What |
 |---|---|
 | `/deb` | apt archive, suite `atoll`, component `main`, arm64 and amd64, signed `InRelease` |
 | `/atoll-archive-keyring.gpg` | the signing key (ed25519, `C4AB 74CB 3D5F 2A7D BA7D  1140 70F7 7380 A110 F811`) |
 
-On an Atoll system the package `atoll-archive-keyring` (from [JumpLink/atoll](https://github.com/JumpLink/atoll))
+On an Atoll system the package `atoll-archive-keyring` (from [atoll-os/atoll](https://github.com/atoll-os/atoll))
 installs the key and the apt source. By hand:
 
 ```sh
-sudo curl -fsSLo /usr/share/keyrings/atoll-archive-keyring.gpg https://jumplink.github.io/atoll-archive/atoll-archive-keyring.gpg
-printf 'Types: deb\nURIs: https://jumplink.github.io/atoll-archive/deb\nSuites: atoll\nComponents: main\nSigned-By: /usr/share/keyrings/atoll-archive-keyring.gpg\n' |
+sudo curl -fsSLo /usr/share/keyrings/atoll-archive-keyring.gpg https://atoll-os.github.io/atoll-archive/atoll-archive-keyring.gpg
+printf 'Types: deb\nURIs: https://atoll-os.github.io/atoll-archive/deb\nSuites: atoll\nComponents: main\nSigned-By: /usr/share/keyrings/atoll-archive-keyring.gpg\n' |
   sudo tee /etc/apt/sources.list.d/atoll.sources
 ```
 
