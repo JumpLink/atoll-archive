@@ -69,5 +69,5 @@ jobs:
       - name: apt reads the published archive
         run: |
           mkdir pub
-          curl -fsSL --retry 5 --retry-delay 10 -o pub/atoll-archive-keyring.gpg https://jumplink.github.io/atoll-archive/atoll-archive-keyring.gpg
-          ATOLL_FPR=C4AB74CB3D5F2A7DBA7D114070F77380A110F811 sh tests/check-deb.sh pub https://jumplink.github.io/atoll-archive/deb
+          curl -fsSL --retry 5 --retry-delay 10 -o pub/atoll-archive-keyring.gpg https://atoll-os.github.io/atoll-archive/atoll-archive-keyring.gpg
+          ATOLL_FPR=C4AB74CB3D5F2A7DBA7D114070F77380A110F811 sh tests/check-deb.sh pub https://atoll-os.github.io/atoll-archive/deb
