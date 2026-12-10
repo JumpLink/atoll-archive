@@ -1,10 +1,12 @@
 # The packages in Atoll's apt archive: one line per .deb, its SHA-256 and the release asset it comes from.
 # Only tagged releases of the source repos; a new version is a new line here (and the old one removed), in a PR.
 # build-deb.sh refuses a file whose hash differs.
-df39f17d5bb3eaf72c74597f4acb4013398c2ce3ff2a9e523227c63eefa14afb https://github.com/JumpLink/atoll/releases/download/atoll/0.1.3/atoll-archive-keyring_0.1.3_all.deb
-c016449ef523c6d2aacc11719a50458768790f103bceb2c955c9b36ce7ee41e2 https://github.com/JumpLink/atoll/releases/download/atoll/0.1.3/atoll-flatpak-defaults_0.1.3_all.deb
-64f139aa791003ddd5c7e771b57ca3d8966b0401da0ec0c66f88df22ded4a699 https://github.com/JumpLink/atoll/releases/download/atoll/0.1.3/atoll-session_0.1.3_all.deb
-a86c1b6736584cf7010c343c50f49889f6bfe2999ed00d96d74cf746d75a5802 https://github.com/JumpLink/atoll/releases/download/atoll/0.1.3/gnome-shell-extension-atoll_0.1.3_all.deb
+e683124ac5d5b41331191093b771df858189108ca0dfeb75d7d9764cb606d3c8 https://github.com/JumpLink/atoll/releases/download/atoll/0.1.4/atoll-archive-keyring_0.1.4_all.deb
+056e5eb712674f03f2b945a4be346a1fb9b99056a107e4955c9a72bf56bf3753 https://github.com/JumpLink/atoll/releases/download/atoll/0.1.4/atoll-branding_0.1.4_all.deb
+e2b4a17ff52b67c311d523416393fd614b217ec4d0964d055425874e0f0392eb https://github.com/JumpLink/atoll/releases/download/atoll/0.1.4/atoll-flatpak-defaults_0.1.4_all.deb
+32f26f44080007e1594cab0a03b3294185122cc1cf7e49eea95a7146d9b2693e https://github.com/JumpLink/atoll/releases/download/atoll/0.1.4/atoll-os-release_0.1.4_all.deb
+0ca3baa17e144d64cf56314722011d4bc581d8bd557bf7dda4c0514e52227d95 https://github.com/JumpLink/atoll/releases/download/atoll/0.1.4/atoll-session_0.1.4_all.deb
+e7d4595a4703425b84621f95a7c33204cb71c8a5d3d1aa01c2df71ac0c6f242c https://github.com/JumpLink/atoll/releases/download/atoll/0.1.4/gnome-shell-extension-atoll_0.1.4_all.deb
 cf2e4c75624e821f1535b64dd07105b98f80755e1d0f24178ce465b12206d0fa https://github.com/JumpLink/lotsman/releases/download/v0.6.0/lotsman-app_0.6.0-1_all.deb
 c8fc076316823267326625f1d827881405ed86e0afccc6e706fb8a4861a03fb1 https://github.com/JumpLink/curlew/releases/download/v0.2.2/curlew_0.2.2-1_amd64.deb
 4b55524644131b0a828a446eb29222be8a589f48b085775758e9f549c6c88bce https://github.com/JumpLink/atoll/releases/download/pkg/libcamera/0.7.2-1%2Bsurya21%2Bfajita14/gstreamer1.0-libcamera_0.7.2-1%2Bsurya21%2Bfajita14_arm64.deb
