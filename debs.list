@@ -11,8 +11,8 @@ d7e941adf3f08cefcb270495f15b5916ea3f5884fcf477c3f7e1655bf2514745 https://github.
 207896c3be6a20ad2b6d1a59314eabd4ae98e3d5d9b0f80108dbe5b5cbc9b3d5 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/gnome-shell-extension-atoll_0.1.10_all.deb
 7f4219e51c8762b9160e6a30f36af2a8eede40e45a4906cfa88f6bdc197891e8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll4/atoll-mobile-shell_51.2.mobile.8-0%2Batoll4_amd64.deb
 5404aa34431805b09a7cc6f2a093ab493e25efdafa92ddc80bd62ec809f3a7bb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll4/atoll-mobile-shell_51.2.mobile.8-0%2Batoll4_arm64.deb
-c9c5a5bfb11d3cea75801f01a31db053392ec2a6ea3ea117fe90989867b072a8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll1/gnome-clocks_51.0-1%2Batoll1_amd64.deb
-51082e7bd107a4c7f9baec0e0910640407ae0b6a5962c06d7f54ba91d371de4f https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll1/gnome-clocks_51.0-1%2Batoll1_arm64.deb
+2224f7f4e66c07aaab8881d776f5ede3852fd096584a18a7ee660ac848857dc0 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll2/gnome-clocks_51.0-1%2Batoll2_amd64.deb
+e9f6853ac6d788f61e978c3605653e5546a981086d58955be472dfb51081964c https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll2/gnome-clocks_51.0-1%2Batoll2_arm64.deb
 cf2e4c75624e821f1535b64dd07105b98f80755e1d0f24178ce465b12206d0fa https://github.com/JumpLink/lotsman/releases/download/v0.6.0/lotsman-app_0.6.0-1_all.deb
 c8fc076316823267326625f1d827881405ed86e0afccc6e706fb8a4861a03fb1 https://github.com/JumpLink/curlew/releases/download/v0.2.2/curlew_0.2.2-1_amd64.deb
 4b55524644131b0a828a446eb29222be8a589f48b085775758e9f549c6c88bce https://github.com/atoll-os/atoll/releases/download/pkg/libcamera/0.7.2-1%2Bsurya21%2Bfajita14/gstreamer1.0-libcamera_0.7.2-1%2Bsurya21%2Bfajita14_arm64.deb
