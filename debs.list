@@ -1,14 +1,14 @@
 # The packages in Atoll's apt archive: one line per .deb, its SHA-256 and the release asset it comes from.
 # Only tagged releases of the source repos; a new version is a new line here (and the old one removed), in a PR.
 # build-deb.sh refuses a file whose hash differs.
-e572c81ddfd2a1c776e5c005d519003e518c4765583d21acc9981a7094d2f91d https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/atoll-apps_0.1.10_all.deb
-b6d58de9164806919e9c1de86a9907b46e17e87a22035c41e4c8cae349288430 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/atoll-archive-keyring_0.1.10_all.deb
-d248713e45828f59f22159c77c1331aaae5ac7dc471ad9d4f5d9259d9dffa375 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/atoll-branding_0.1.10_all.deb
-646991d39574ff8044ac2fd9a597dfb3b7cb67ddabd2a0ba5c059d4d72ef7f94 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/atoll-flatpak-defaults_0.1.10_all.deb
-d7e941adf3f08cefcb270495f15b5916ea3f5884fcf477c3f7e1655bf2514745 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/atoll-os-release_0.1.10_all.deb
-473223260ec6dadc790f8f8a48df095735620a23a040168dff479107907753cb https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/atoll-password_0.1.10_arm64.deb
-86594ac8557ce4cb2c6b588f739779c0efde8533d5081b1cc598b0dbdada8467 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/atoll-session_0.1.10_all.deb
-207896c3be6a20ad2b6d1a59314eabd4ae98e3d5d9b0f80108dbe5b5cbc9b3d5 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/gnome-shell-extension-atoll_0.1.10_all.deb
+b2569872f096d446e1f7753ef62650e659bc354b0f2030cfc8897002ca585a53 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.11/atoll-apps_0.1.11_all.deb
+2ffabe76c2fd9839571099ef0714321f22b9e48efed984362117eddf2fa72383 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.11/atoll-archive-keyring_0.1.11_all.deb
+cb52af99d06e535d87590ecdb00e614b6aed47d5bfb2c5bf8488c193a5db4926 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.11/atoll-branding_0.1.11_all.deb
+037906fe4f743c59cdee2efff4e0354f1621d05867958ae2716be66a481fc31b https://github.com/atoll-os/atoll/releases/download/atoll/0.1.11/atoll-flatpak-defaults_0.1.11_all.deb
+d4eb4bccf0b62eef1f904d15c7544205ae3588124ae5fccf8a58400091a7237f https://github.com/atoll-os/atoll/releases/download/atoll/0.1.11/atoll-os-release_0.1.11_all.deb
+ff6048d19b148547aa6d90a1f6602587b40afb2cbcb4f2f9266988a3e135fa45 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.11/atoll-password_0.1.11_arm64.deb
+e489c0b178f44c2cbea45bd51d429b401fb8a371a780d9ee11ba87be7be94f7c https://github.com/atoll-os/atoll/releases/download/atoll/0.1.11/atoll-session_0.1.11_all.deb
+4b695a17c55dbd8a861f280211d228539cc3b644134f50ae25805aba9296b3ae https://github.com/atoll-os/atoll/releases/download/atoll/0.1.11/gnome-shell-extension-atoll_0.1.11_all.deb
 7f4219e51c8762b9160e6a30f36af2a8eede40e45a4906cfa88f6bdc197891e8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll4/atoll-mobile-shell_51.2.mobile.8-0%2Batoll4_amd64.deb
 5404aa34431805b09a7cc6f2a093ab493e25efdafa92ddc80bd62ec809f3a7bb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll4/atoll-mobile-shell_51.2.mobile.8-0%2Batoll4_arm64.deb
 62af27d03e5b679d26aaa33f3d28389267d2049b7bfe369cb0d1a57f132394c3 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll3/gnome-clocks_51.0-1%2Batoll3_amd64.deb
