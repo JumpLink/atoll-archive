@@ -9,8 +9,6 @@ ade6e65f1c9bf194da6a5d3853f9ec11a3e5b5df15af709e0c660a6e3e99eac8 https://github.
 adcaeb5b89a350e8e2417970dd7ce253e0ec9db64c7d3da4ead396ac730406f3 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/atoll-password_0.1.12_arm64.deb
 59cfc6d0bec81b0dda22c7320852b699e69b3350b295a84d2f17461b90da8e83 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/atoll-session_0.1.12_all.deb
 08e9aa8a18faf7b9ac0fedc01fa7fed1c47f27d83bb9cebfbe69f7ec18673b69 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/gnome-shell-extension-atoll_0.1.12_all.deb
-7f4219e51c8762b9160e6a30f36af2a8eede40e45a4906cfa88f6bdc197891e8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll4/atoll-mobile-shell_51.2.mobile.8-0%2Batoll4_amd64.deb
-5404aa34431805b09a7cc6f2a093ab493e25efdafa92ddc80bd62ec809f3a7bb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll4/atoll-mobile-shell_51.2.mobile.8-0%2Batoll4_arm64.deb
 cf2e4c75624e821f1535b64dd07105b98f80755e1d0f24178ce465b12206d0fa https://github.com/JumpLink/lotsman/releases/download/v0.6.0/lotsman-app_0.6.0-1_all.deb
 c8fc076316823267326625f1d827881405ed86e0afccc6e706fb8a4861a03fb1 https://github.com/JumpLink/curlew/releases/download/v0.2.2/curlew_0.2.2-1_amd64.deb
 4b55524644131b0a828a446eb29222be8a589f48b085775758e9f549c6c88bce https://github.com/atoll-os/atoll/releases/download/pkg/libcamera/0.7.2-1%2Bsurya21%2Bfajita14/gstreamer1.0-libcamera_0.7.2-1%2Bsurya21%2Bfajita14_arm64.deb
@@ -33,3 +31,5 @@ e365ef27945f05f6a40f64bcb70389b0f8b9b071ca194a042dbf989e0be2bee8 https://github.
 af5c7a58fdbe01760616b91f55233456eed802b41ee3af06db0942916a5e7c24 https://github.com/atoll-os/atoll/releases/download/pkg/network-manager/1.58.1-1%2Bfajita1/network-manager-tui_1.58.1-1%2Bfajita1_arm64.deb
 68a3dde04b6bdd86258d2d730686a9d7e72c396228a221bf62bec41c2e3a58b0 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll4/gnome-clocks_51.0-1%2Batoll4_amd64.deb
 67441d8b204fbc44bbe2e1119862a3f84bc40d34512eabda891bb8d68add3c29 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll4/gnome-clocks_51.0-1%2Batoll4_arm64.deb
+5985992c75d4509e26caf12f79df61877b233f1ef0d4e3f7bfc69c1ba4cd2f44 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll5/atoll-mobile-shell_51.2.mobile.8-0%2Batoll5_amd64.deb
+31458b513e0031b0d1f1f88fc0d127a071580deff6e04bff0bd5418518b4f292 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll5/atoll-mobile-shell_51.2.mobile.8-0%2Batoll5_arm64.deb
