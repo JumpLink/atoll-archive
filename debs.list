@@ -9,8 +9,8 @@ d7e941adf3f08cefcb270495f15b5916ea3f5884fcf477c3f7e1655bf2514745 https://github.
 473223260ec6dadc790f8f8a48df095735620a23a040168dff479107907753cb https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/atoll-password_0.1.10_arm64.deb
 86594ac8557ce4cb2c6b588f739779c0efde8533d5081b1cc598b0dbdada8467 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/atoll-session_0.1.10_all.deb
 207896c3be6a20ad2b6d1a59314eabd4ae98e3d5d9b0f80108dbe5b5cbc9b3d5 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.10/gnome-shell-extension-atoll_0.1.10_all.deb
-c1baf5cc344f43d7be55a4f828f49917f9c47a3b87b0cdf540b0d52e1df38bf8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll3/atoll-mobile-shell_51.2.mobile.8-0%2Batoll3_amd64.deb
-5e8b63ee6e6e05ce62bb7559ddb5ece60c5b4e13ea115abf46afdd870bdac757 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll3/atoll-mobile-shell_51.2.mobile.8-0%2Batoll3_arm64.deb
+7f4219e51c8762b9160e6a30f36af2a8eede40e45a4906cfa88f6bdc197891e8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll4/atoll-mobile-shell_51.2.mobile.8-0%2Batoll4_amd64.deb
+5404aa34431805b09a7cc6f2a093ab493e25efdafa92ddc80bd62ec809f3a7bb https://github.com/atoll-os/atoll/releases/download/pkg/atoll-mobile-shell/51.2.mobile.8-0%2Batoll4/atoll-mobile-shell_51.2.mobile.8-0%2Batoll4_arm64.deb
 c9c5a5bfb11d3cea75801f01a31db053392ec2a6ea3ea117fe90989867b072a8 https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll1/gnome-clocks_51.0-1%2Batoll1_amd64.deb
 51082e7bd107a4c7f9baec0e0910640407ae0b6a5962c06d7f54ba91d371de4f https://github.com/atoll-os/atoll/releases/download/pkg/atoll-clocks/51.0-1%2Batoll1/gnome-clocks_51.0-1%2Batoll1_arm64.deb
 cf2e4c75624e821f1535b64dd07105b98f80755e1d0f24178ce465b12206d0fa https://github.com/JumpLink/lotsman/releases/download/v0.6.0/lotsman-app_0.6.0-1_all.deb
