@@ -1,14 +1,14 @@
 # The packages in Atoll's apt archive: one line per .deb, its SHA-256 and the release asset it comes from.
 # Only tagged releases of the source repos; a new version is a new line here (and the old one removed), in a PR.
 # build-deb.sh refuses a file whose hash differs.
-11f6f3c292ee610ae4c174eaa0a86483b095bc6af9411ef2256b085a903a5dbc https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/atoll-apps_0.1.12_all.deb
-e9332a96247223f7a6499196477bf59104cf6e248797972d80c9d1d470519052 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/atoll-archive-keyring_0.1.12_all.deb
-9031842dcfb611ea13b9a39dd17d102be5413f3197a988f3bf2811f2e19315bc https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/atoll-branding_0.1.12_all.deb
-ade6e65f1c9bf194da6a5d3853f9ec11a3e5b5df15af709e0c660a6e3e99eac8 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/atoll-flatpak-defaults_0.1.12_all.deb
-541adae46f8187fb9ea8c7159bad3787d9ff4309c4892773b828764c45adec93 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/atoll-os-release_0.1.12_all.deb
-adcaeb5b89a350e8e2417970dd7ce253e0ec9db64c7d3da4ead396ac730406f3 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/atoll-password_0.1.12_arm64.deb
-59cfc6d0bec81b0dda22c7320852b699e69b3350b295a84d2f17461b90da8e83 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/atoll-session_0.1.12_all.deb
-08e9aa8a18faf7b9ac0fedc01fa7fed1c47f27d83bb9cebfbe69f7ec18673b69 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.12/gnome-shell-extension-atoll_0.1.12_all.deb
+d8496ac3024b289af86ca94f1ac6c8ada2481bf0eb57f763e037f6373c59033a https://github.com/atoll-os/atoll/releases/download/atoll/0.1.13/atoll-apps_0.1.13_all.deb
+58d14b3e71be03b8ee9e6be97afaa91cecc94e0060d8d7e46fad339f90397856 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.13/atoll-archive-keyring_0.1.13_all.deb
+e9bb097097b8f335719b6a39334f19c7223a860666371abb6c1ad3fff1c7a7eb https://github.com/atoll-os/atoll/releases/download/atoll/0.1.13/atoll-branding_0.1.13_all.deb
+3a24822596d83dbb969882738c251efb4d02425760d36739166b688285235841 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.13/atoll-flatpak-defaults_0.1.13_all.deb
+708c3fbc1f5d5a07c38744757f5548431179fbb48bbb4cea00175efd0ea57b5c https://github.com/atoll-os/atoll/releases/download/atoll/0.1.13/atoll-os-release_0.1.13_all.deb
+93905649c359c99673270aec7fe95e592d341abd13bc900b12c5462bfb9a78db https://github.com/atoll-os/atoll/releases/download/atoll/0.1.13/atoll-password_0.1.13_arm64.deb
+5b00d24d88c56ae9e0cfa852fd2a0f9c9ea5b30280544f665f9e4ca13ca6f24c https://github.com/atoll-os/atoll/releases/download/atoll/0.1.13/atoll-session_0.1.13_all.deb
+527ecf4a6b1499ebd2f76502f1a277f9e9a6ffa03c4fa7f42e67bcf50b3ac242 https://github.com/atoll-os/atoll/releases/download/atoll/0.1.13/gnome-shell-extension-atoll_0.1.13_all.deb
 cf2e4c75624e821f1535b64dd07105b98f80755e1d0f24178ce465b12206d0fa https://github.com/JumpLink/lotsman/releases/download/v0.6.0/lotsman-app_0.6.0-1_all.deb
 c8fc076316823267326625f1d827881405ed86e0afccc6e706fb8a4861a03fb1 https://github.com/JumpLink/curlew/releases/download/v0.2.2/curlew_0.2.2-1_amd64.deb
 4b55524644131b0a828a446eb29222be8a589f48b085775758e9f549c6c88bce https://github.com/atoll-os/atoll/releases/download/pkg/libcamera/0.7.2-1%2Bsurya21%2Bfajita14/gstreamer1.0-libcamera_0.7.2-1%2Bsurya21%2Bfajita14_arm64.deb
